@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ѕρσтℓιgнт ѕqυα∂</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #7a00ff, #2a0066, #000);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            margin-top: 70px;
+            font-size: 48px;
+            font-weight: 600;
+            background: linear-gradient(90deg, #ffb3ff, #ffffff, #d1b3ff);
+            -webkit-background-clip: text;
+            color: transparent;
+            animation: glow 3s infinite linear;
+            letter-spacing: 2px;
+        }
+
+        @keyframes glow {
+            0% { text-shadow: 0 0 10px #b479ff; }
+            50% { text-shadow: 0 0 25px #ce9bff; }
+            100% { text-shadow: 0 0 10px #b479ff; }
+        }
+
+        .tagline {
+            margin-top: 10px;
+            font-size: 18px;
+            opacity: 0.85;
+        }
+
+        .card {
+            margin-top: 50px;
+            width: 85%;
+            max-width: 450px;
+            padding: 25px;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 0 20px rgba(150, 0, 255, 0.3);
+            animation: cardIn 1.2s ease;
+        }
+
+        @keyframes cardIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        a {
+            display: block;
+            padding: 14px;
+            font-size: 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            transition: 0.25s;
+        }
+
+        a:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+    <header>ѕρσтℓιgнт ѕqυα∂</header>
+    <div class="tagline">The official portal of SpotlixHQ ✦ Digital Vibes Only</div>
+
+    <div class="card">
+        <div class="links">
+            <a href="https://www.instagram.com/spotlixhq?igsh=anVtYmNqcGZ5aGFo">Instagram</a>
+            <a href="https://t.me/SpotlixHQ">Telegram</a>
+            <a href="mailto:spotlixhq@gmail.com">Email</a>
+            <a href="https://www.youtube.com/@SpotlixHQ">YouTube</a>
+        </div>
+    </div>
+
+    <footer>© 2025 ѕρσтℓιgнт ѕqυα∂ • Powered by SpotlixHQ</footer>
+</body>
+</html>
